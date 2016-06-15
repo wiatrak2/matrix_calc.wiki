@@ -1,5 +1,5 @@
 ## matrix (template)
-```
+```C++
 template <typename T>
 class matrix
 ```
@@ -7,7 +7,7 @@ class matrix
 klasa `matrix` to reprezentacja macierzy dowolnego typu o wymiarach n x m. 
 
 ### pola
-```
+```C++
 protected:
     int swap_counter;
 public:
@@ -19,7 +19,7 @@ public:
 pole `swap_counter` oblicza ilość zamian wierszy przy Eliminacji Gaussa co jest potrzebne do ustalenia znaku wyznacznika macierzy. `row` i `column` wyznaczają rozmiar macierzy, a `mtx` to reprezentacja danej macierzy.
 
 ### konstruktory
-```
+```C++
     matrix ( )
     matrix (std::initializer_list < std::initializer_list <T> > init)
     matrix ( const std::vector< std::vector<T> > & init )
@@ -31,7 +31,7 @@ pole `swap_counter` oblicza ilość zamian wierszy przy Eliminacji Gaussa co je
 konstruktor pusty ustawia wymiary macierzy na 0 a `mtx` na wektor pusty. Dostępny jest copy constructor a także konstruktory używające `std::vector` `std::initializer_list` (opisanej w Vector) oraz fuzji `std::vector` z obiektem klasy `vector`
 
 ### metody
-```
+```C++
     void pivot ( int i, int row_begin )
     void gaussEliminaton ( )
     int rank ( )
@@ -46,7 +46,7 @@ konstruktor pusty ustawia wymiary macierzy na 0 a `mtx` na wektor pusty. Dostęp
 metoda `gaussElimination` doprowadza macierz do postaci schodkowej używając przy tym metody `pivot`. `rank` wyznacza wymiar zadanej macierzy, `transpose` transponuje macierz, `rowToVector` i `columnToVector` zwracają obiekt klasy `vector` o wartościach zadanych odpowiednią kolumną/wierszem macierzy. `eq_res_amount` na podstawie rzędu macierzy oraz macierzy rozszerzonej zadanej za pomocą parametru typu `vector` oblicza ilość rozwiązań układu równań reprezentowanego przez macierz oraz wektor. `vecToMtx` przyjmuje jako parametr obiekt klasy `vector` i tworzy odpowiadającą mu macierz.
 
 ### operatory
-```
+```C++
     std::vector <T> & operator [] (  int i )  
     const std::vector <T> & operator [] ( int i ) const
     template <typename T>
