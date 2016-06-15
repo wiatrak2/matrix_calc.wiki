@@ -43,7 +43,7 @@ konstruktor pusty ustawia wymiary macierzy na 0 a `mtx` na wektor pusty. Dostęp
     matrix <T> vecToMtx (const vector <T> & v)
 ```
 
-metoda `gaussElimination` doprowadza macierz do postaci schodkowej używając przy tym metody `pivot`. `rank` wyznacza wymiar zadanej macierzy, `transpose` transponuje macierz, `rowToVector` i `columnToVector` zwracają obiekt klasy `vector` o wartościach zadanych odpowiednią kolumną/wierszem macierzy. `vecToMtx` przyjmuje jako parametr obiekt klasy `vector` i tworzy odpowiadającą mu macierz.
+metoda `gaussElimination` doprowadza macierz do postaci schodkowej używając przy tym metody `pivot`. `rank` wyznacza wymiar zadanej macierzy, `transpose` transponuje macierz, `rowToVector` i `columnToVector` zwracają obiekt klasy `vector` o wartościach zadanych odpowiednią kolumną/wierszem macierzy. `eq_res_amount` na podstawie rzędu macierzy oraz macierzy rozszerzonej zadanej za pomocą parametru typu `vector` oblicza ilość rozwiązań układu równań reprezentowanego przez macierz oraz wektor. `vecToMtx` przyjmuje jako parametr obiekt klasy `vector` i tworzy odpowiadającą mu macierz.
 
 ### operatory
 ```
