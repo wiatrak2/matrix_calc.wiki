@@ -50,9 +50,7 @@ metoda abs używana jest wyłącznie do Eliminacji Gaussa aby pola o wartości `
     template <typename T>
     imaginary <T> operator - (const imaginary <T> & im1, const imaginary <T> & im2)
 
-...
-...
-...
+  . . . 
 
    template <typename T>
    std::ostream& operator << ( std::ostream& stream, const imaginary <T> & im1 )
