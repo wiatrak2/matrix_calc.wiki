@@ -40,7 +40,7 @@ klasa sqare_matrix dziedziczy po klasie matrix. Jej obiekty reprezentują macier
     }
 ```
 konstruktory klasy `square_matrix` wywołują konstruktory nad klasy sprawdzając jednocześnie, czy macierz jest prawidłowych rozmiarów.
-```
+
 ### dodatkowe metody
 ```
     T determinant ( )
