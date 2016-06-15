@@ -2,7 +2,7 @@
 
 obiekty klasy rational reprezentują ułamki zwykłe o współczynnikach typu `int`
 
-# konsturktory
+### konsturktory
 
 ```
     rational ( );
@@ -12,7 +12,7 @@ obiekty klasy rational reprezentują ułamki zwykłe o współczynnikach typu `i
 
 w klasie rational występują trzy konstruktory. Konstruktor pusty tworzy ułamek 0/1. Konstruktor, który przyjmuje jako parametr `int i` tworzy ułamek i/1 natomiast konstruktor z dwoma parametrami `int num` oraz `int denum` tworzy ułamek postaci num/denum
 
-# metody
+### metody
 ```
     void normalize ( );
     static int gcd ( int n1, int n2 );
@@ -20,7 +20,7 @@ w klasie rational występują trzy konstruktory. Konstruktor pusty tworzy ułame
 ```
 metoda `normalize` oblicza gcd licznika i mianownika obiektu za pomocą funkcji `gcd` a następnie dzieli obie wartości ułamka przez ich największy wspólny dzielnik tworząc w ten sposób ułamek nieskracalny. Dodatkowo zapewnia, że `-` dla ułamka mniejszego od 0 zawsze jest w mianowniku. Metoda `rational abs` przyjmuje jako parametr obiekt klasy `rational` i zwraca jego wartość bezwzględną.
 
-#operatory
+### operatory
 ```
     void operator += ( const rational& r );
     void operator += (int n);
