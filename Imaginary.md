@@ -6,6 +6,7 @@ class imaginary
 obiekty klasy imaginary reprezentują liczby zespolone o części rzeczywistej `T rz` i urojonej `T im` dowolnego typu `T`
 
 ### konstruktory
+```
     imaginary ( )
     : rz { 0 },
     im { 0 }
@@ -54,5 +55,5 @@ metoda abs używana jest wyłącznie do Eliminacji Gaussa aby pola o wartości `
      . .
     template <typename T>
     std::ostream& operator << ( std::ostream& stream, const imaginary <T> & im1 )
-
+```
 liczne operatory umożliwiające operacje na liczbach zespolonych.
