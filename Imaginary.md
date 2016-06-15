@@ -1,4 +1,8 @@
-## imaginary (template <T>)
+## imaginary (template)
+```
+template <typename T>
+class imaginary
+```
 obiekty klasy imaginary reprezentują liczby zespolone o części rzeczywistej `T rz` i urojonej `T im` dowolnego typu `T`
 
 ### konstruktory
