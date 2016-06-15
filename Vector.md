@@ -1,12 +1,12 @@
 ## vector (template)
-```
+```C++
 template <typename T>
 class vector
 ```
 obiekty klasy `vector` symbolizują wektor matematyczny dowolnego wymiaru. Reprezentacją wektora jest `std::vector <T> vec;`
 
 ### konstruktory
- ```
+ ```C++
     vector ( )
     {
         vec = std::vector <T> ();
@@ -33,7 +33,7 @@ obiekty klasy `vector` symbolizują wektor matematyczny dowolnego wymiaru. Repre
 Podobnie jak w pozostałych klasach obiekty klasy `vector` mogą być zadane na wiele sposobów, w tym poprzez `std::initializer_list` dostępną od standardu C++ 11 [std::initializer_list](http://en.cppreference.com/w/cpp/utility/initializer_list)
 
 ### metody
-```
+```C++
     double length () const
 
     template <typename T>
@@ -42,7 +42,7 @@ Podobnie jak w pozostałych klasach obiekty klasy `vector` mogą być zadane na 
 metoda `length` oblicza długość wektora. `T dot_product` oblicza iloczyn skalarny wektorów `v1` i `v2`
 
 ### operatory
-```
+```C++
     T& operator [] (  int i )  
     const T& operator [] ( int i ) const
     void operator += (const vector & v)
